@@ -1,0 +1,138 @@
+%!PS-Adobe-3.0
+%%Creator: Rhinoceros
+%%Title: (souaf_fix.AI)
+%%BoundingBox: 207 288 403 484
+%%DocumentProcessColors: Black
+%%DocumentNeededResources: procset Adobe_packedarray 2.0 0
+%%+ procset Adobe_cmykcolor 1.1 0
+%%+ procset Adobe_cshow 1.1 0
+%%+ procset Adobe_customcolor 1.0 0
+%%+ procset Adobe_typography_AI3 1.0 0
+%%+ procset Adobe_IllustratorA_AI3 1.0 0
+%AI3_ColorUsage: Color
+%AI3_TemplateBox: 288 384 288 384
+%AI3_TileBox: 0 0 576 768
+%AI3_DocumentPreview: None
+%%Template:
+%%PageOrigin:0 0
+%%EndComments
+%%BeginProlog
+%%IncludeResource: procset Adobe_packedarray 2.0 0
+Adobe_packedarray /initialize get exec
+%%IncludeResource: procset Adobe_cmykcolor 1.1 0
+%%IncludeResource: procset Adobe_cshow 1.1 0
+%%IncludeResource: procset Adobe_customcolor 1.0 0
+%%IncludeResource: procset Adobe_typography_AI3 1.0 0
+%%IncludeResource: procset Adobe_IllustratorA_AI3 1.0 0
+%%EndProlog
+%%BeginSetup
+Adobe_cmykcolor /initialize get exec
+Adobe_cshow /initialize get exec
+Adobe_customcolor /initialize get exec
+Adobe_typography_AI3 /initialize get exec
+Adobe_IllustratorA_AI3 /initialize get exec
+%%EndSetup
+%AI5_BeginLayer
+1 1 1 1 0 0 -1 105 105 105 Lb
+(RandomLayoutInformation) Ln
+0 A
+0 R
+0.4118 0.4118 0.4118 XA
+0.4118 0.4118 0.4118 Xa
+0 i 1 J 1 j 1.0000 w 4 M []0 d
+0 D
+208.6467 289.5535 m
+402.2586 289.5535 L
+402.2586 483.1655 L
+208.6467 483.1655 L
+208.6467 289.5535 L
+s
+LB
+%AI5_EndLayer--
+%AI5_BeginLayer
+1 1 1 1 0 0 -1 105 105 105 Lb
+(AssemblyStrategy - By User::P4_Soulaf::RealtimeMimic::AssemblyStrategy::Actual) Ln
+0 A
+0 R
+0.4118 0.4118 0.4118 XA
+0.4118 0.4118 0.4118 Xa
+0 i 1 J 1 j 1.0000 w 4 M []0 d
+0 D
+375.7332 356.1733 m
+335.6389 386.3595 L
+S
+0.4118 0.4118 0.4118 XA
+0.4118 0.4118 0.4118 Xa
+0 i 1 J 1 j 1.0000 w 4 M []0 d
+0 D
+375.7332 416.5458 m
+305.4526 401.4526 L
+S
+0.7451 0.7451 0.7451 XA
+0.7451 0.7451 0.7451 Xa
+0 i 1 J 1 j 1.0000 w 4 M []0 d
+0 D
+375.7332 386.3595 m
+275.2664 386.3595 L
+S
+0.4118 0.4118 0.4118 XA
+0.4118 0.4118 0.4118 Xa
+0 i 1 J 1 j 1.0000 w 4 M []0 d
+0 D
+235.1721 386.3595 m
+275.2664 416.5458 L
+S
+0.7451 0.7451 0.7451 XA
+0.7451 0.7451 0.7451 Xa
+0 i 1 J 1 j 1.0000 w 4 M []0 d
+0 D
+235.1721 416.5458 m
+275.2664 356.1733 L
+S
+0.4118 0.4118 0.4118 XA
+0.4118 0.4118 0.4118 Xa
+0 i 1 J 1 j 1.0000 w 4 M []0 d
+0 D
+375.7332 356.1733 m
+335.6389 386.3595 L
+S
+0.4118 0.4118 0.4118 XA
+0.4118 0.4118 0.4118 Xa
+0 i 1 J 1 j 1.0000 w 4 M []0 d
+0 D
+375.7332 416.5458 m
+305.4526 401.4526 L
+S
+0.4118 0.4118 0.4118 XA
+0.4118 0.4118 0.4118 Xa
+0 i 1 J 1 j 1.0000 w 4 M []0 d
+0 D
+235.1721 356.1733 m
+305.4526 371.2664 L
+S
+0.4118 0.4118 0.4118 XA
+0.4118 0.4118 0.4118 Xa
+0 i 1 J 1 j 1.0000 w 4 M []0 d
+0 D
+235.1721 386.3595 m
+275.2664 416.5458 L
+S
+0.4118 0.4118 0.4118 XA
+0.4118 0.4118 0.4118 Xa
+0 i 1 J 1 j 1.0000 w 4 M []0 d
+0 D
+235.1721 356.1733 m
+305.4526 371.2664 L
+S
+LB
+%AI5_EndLayer--
+%%PageTrailer
+gsave annotatepage grestore showpage
+%%Trailer
+Adobe_IllustratorA_AI3 /terminate get exec
+Adobe_typography_AI3 /terminate get exec
+Adobe_customcolor /terminate get exec
+Adobe_cshow /terminate get exec
+Adobe_cmykcolor /terminate get exec
+Adobe_packedarray /terminate get exec
+%%EOF
